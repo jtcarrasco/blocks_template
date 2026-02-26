@@ -1,0 +1,4 @@
+wordpress/
+*.sql
+.lando/
+src/plugins/hello-blocks/node_modules/

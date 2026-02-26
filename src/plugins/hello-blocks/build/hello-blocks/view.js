@@ -1,0 +1,1 @@
+console.log("Hello World! (from blocks-template-hello-blocks block)");
