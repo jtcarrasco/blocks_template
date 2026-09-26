@@ -2,3 +2,7 @@ wordpress/
 *.sql
 .lando/
 src/plugins/hello-blocks/node_modules/
+
+# Claude Code project config: local only, never published
+.claude/
+CLAUDE.md
